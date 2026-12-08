@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Примеры работ — Мастерская «Шлейф»</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="topbar">
+    <div class="container topbar-inner">
+      <div class="topbar-group">
+        <span><span class="status-dot"></span>Пн–Пт 10:00–19:00 · Сб 11:00–16:00</span>
+        <span>ул. Заводская, 14, офис 203</span>
+      </div>
+      <div class="topbar-group">
+        <a href="tel:+79990001234">+7 (999) 000-12-34</a>
+        <a href="https://t.me/shleif_service" rel="noopener noreferrer">Telegram</a>
+      </div>
+    </div>
+  </div>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">
+        <span class="brand-mark"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+            <rect x="2" y="2" width="12" height="12" rx="1.5" stroke="currentColor" stroke-width="1.5"/>
+            <line x1="5.5" y1="2.5" x2="5.5" y2="13.5" stroke="currentColor" stroke-width="1.3"/>
+            <line x1="8" y1="2.5" x2="8" y2="13.5" stroke="#cc4418" stroke-width="1.5"/>
+            <line x1="10.5" y1="2.5" x2="10.5" y2="13.5" stroke="currentColor" stroke-width="1.3"/>
+          </svg></span>
+        <span>Шлейф</span>
+        <span class="brand-sub">сервис пк и ноутбуков</span>
+      </a>
+      <nav class="nav" aria-label="Основная навигация">
+        <a href="index.html">Главная</a>
+        <a href="services.html">Прайс</a>
+        <a href="calculator.html">Калькулятор</a>
+        <a href="works.html" aria-current="page">Примеры работ</a>
+        <a href="contacts.html">Контакты</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <span class="eyebrow">Журнал мастерской</span>
+    <h1>Примеры выполненных работ</h1>
+    <p class="lead">
+      Типовые обращения с описанием неисправности, перечнем выполненных работ, реальными сроками и итоговым чеком.
+    </p>
+
+    <div class="grid-2">
+      <article class="case-card">
+        <div class="case-header">
+          <h3>Перегрев и троттлинг игрового ноутбука Lenovo Legion 5</h3>
+          <span class="case-tag">#01</span>
+        </div>
+        <p><strong>Симптом:</strong> процессор уходил в 97 °C через 5 минут нагрузки, частоты падали вдвое, вентиляторы работали на максимуме даже в браузере.</p>
+        <p><strong>Что сделали:</strong> разобрали систему охлаждения, вычистили плотный слой пыли из радиаторов, заменили высохшую пасту на фазовый переход PTM7950 и обновили термопрокладки на цепях питания. Под нагрузкой температура стабилизировалась на 76 °C.</p>
+        <dl class="case-facts">
+          <div>
+            <dt>Срок</dt>
+            <dd>1 рабочий день</dd>
+          </div>
+          <div>
+            <dt>Итог (работа + расходники)</dt>
+            <dd class="price">2 900 ₽</dd>
+          </div>
+        </dl>
+      </article>
+
+      <article class="case-card">
+        <div class="case-header">
+          <h3>Ускорение офисного ноутбука HP 250 G7 без переустановки ОС</h3>
+          <span class="case-tag">#02</span>
+        </div>
+        <p><strong>Симптом:</strong> система загружалась около 4 минут, диск в диспетчере задач постоянно висел на 100%, на ноутбуке стояли рабочие программы и локальные базы.</p>
+        <p><strong>Что сделали:</strong> добавили NVMe SSD на 512 ГБ в свободный слот M.2 и планку ОЗУ на 8 ГБ, перенесли существующую систему на SSD через клонирование, старый HDD оставили под архив.</p>
+        <dl class="case-facts">
+          <div>
+            <dt>Срок</dt>
+            <dd>3 часа</dd>
+          </div>
+          <div>
+            <dt>Итог (только работа)</dt>
+            <dd class="price">2 200 ₽</dd>
+          </div>
+        </dl>
+      </article>
+
+      <article class="case-card">
+        <div class="case-header">
+          <h3>ПК выключается через 10 секунд после запуска игры</h3>
+          <span class="case-tag">#03</span>
+        </div>
+        <p><strong>Симптом:</strong> компьютер стабильно работал в системе, но при запуске любой 3D-нагрузки мгновенно уходил в перезагрузку без синего экрана.</p>
+        <p><strong>Что сделали:</strong> проверили напряжения на тестовом стенде — старый блок питания проседал по линии 12 В под нагрузкой. Установили новый БП заказчика на 650 Вт, переложили кабели и прогнали 40-минутный тест OCCT Power.</p>
+        <dl class="case-facts">
+          <div>
+            <dt>Срок</dt>
+            <dd>4 часа</dd>
+          </div>
+          <div>
+            <dt>Итог (только работа)</dt>
+            <dd class="price">1 100 ₽</dd>
+          </div>
+        </dl>
+      </article>
+
+      <article class="case-card">
+        <div class="case-header">
+          <h3>Сборка тихого системного блока для разработки и монтажа</h3>
+          <span class="case-tag">#04</span>
+        </div>
+        <p><strong>Симптом:</strong> заказчик принёс комплектующие в коробках, требовалась аккуратная сборка, настройка кривых вентиляторов и обновление BIOS под новый процессор.</p>
+        <p><strong>Что сделали:</strong> собрали ПК, уложили кабели за задней стенкой, обновили BIOS, включили XMP-профиль памяти, настроили плавные обороты корпусных кулеров и проверили стабильность памяти и охлаждения.</p>
+        <dl class="case-facts">
+          <div>
+            <dt>Срок</dt>
+            <dd>1 рабочий день</dd>
+          </div>
+          <div>
+            <dt>Итог (работа)</dt>
+            <dd class="price">2 500 ₽</dd>
+          </div>
+        </dl>
+      </article>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span class="footer-brand">Мастерская «Шлейф» · Ремонт и обслуживание компьютеров</span>
+      <span>ул. Заводская, 14, офис 203 · Пн–Сб</span>
+    </div>
+  </footer>
+</body>
+</html>

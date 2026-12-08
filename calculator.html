@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Калькулятор стоимости — Мастерская «Шлейф»</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="topbar">
+    <div class="container topbar-inner">
+      <div class="topbar-group">
+        <span><span class="status-dot"></span>Пн–Пт 10:00–19:00 · Сб 11:00–16:00</span>
+        <span>ул. Заводская, 14, офис 203</span>
+      </div>
+      <div class="topbar-group">
+        <a href="tel:+79990001234">+7 (999) 000-12-34</a>
+        <a href="https://t.me/shleif_service" rel="noopener noreferrer">Telegram</a>
+      </div>
+    </div>
+  </div>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">
+        <span class="brand-mark"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+            <rect x="2" y="2" width="12" height="12" rx="1.5" stroke="currentColor" stroke-width="1.5"/>
+            <line x1="5.5" y1="2.5" x2="5.5" y2="13.5" stroke="currentColor" stroke-width="1.3"/>
+            <line x1="8" y1="2.5" x2="8" y2="13.5" stroke="#cc4418" stroke-width="1.5"/>
+            <line x1="10.5" y1="2.5" x2="10.5" y2="13.5" stroke="currentColor" stroke-width="1.3"/>
+          </svg></span>
+        <span>Шлейф</span>
+        <span class="brand-sub">сервис пк и ноутбуков</span>
+      </a>
+      <nav class="nav" aria-label="Основная навигация">
+        <a href="index.html">Главная</a>
+        <a href="services.html">Прайс</a>
+        <a href="calculator.html" aria-current="page">Калькулятор</a>
+        <a href="works.html">Примеры работ</a>
+        <a href="contacts.html">Контакты</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container" id="calc-app">
+    <span class="eyebrow">Предварительная смета</span>
+    <h1>Калькулятор стоимости работ</h1>
+    <p class="lead">
+      Отметьте нужные позиции, чтобы прикинуть стоимость до визита в мастерскую. Готовый расчёт можно скопировать одним нажатием и отправить нам в мессенджер.
+    </p>
+
+    <div class="device-switch" role="radiogroup" aria-label="Тип устройства">
+      <label>
+        <input type="radio" name="device" value="laptop" checked>
+        <span>Ноутбук</span>
+      </label>
+      <label>
+        <input type="radio" name="device" value="pc">
+        <span>Стационарный ПК</span>
+      </label>
+    </div>
+
+    <div class="calc-layout">
+      <div class="calc-list">
+        <label class="calc-item">
+          <span class="calc-item-left">
+            <input type="checkbox" class="calc-service" data-name="Чистка охлаждения и замена термопасты" data-laptop="1800" data-pc="1400">
+            <span>
+              <span class="calc-item-title">Чистка охлаждения и замена термопасты</span>
+              <span class="calc-item-note">Разборка, удаление пыли, свежая термопаста, тест температур</span>
+            </span>
+          </span>
+          <span class="price item-price">1 800 ₽</span>
+        </label>
+
+        <label class="calc-item">
+          <span class="calc-item-left">
+            <input type="checkbox" class="calc-service" data-name="Замена термопрокладок (VRM и видеопамять)" data-laptop="1100" data-pc="1900">
+            <span>
+              <span class="calc-item-title">Замена термопрокладок (VRM и видеопамять)</span>
+              <span class="calc-item-note">Для игровых ноутбуков или дискретной видеокарты ПК</span>
+            </span>
+          </span>
+          <span class="price item-price">1 100 ₽</span>
+        </label>
+
+        <label class="calc-item">
+          <span class="calc-item-left">
+            <input type="checkbox" class="calc-service" data-name="Установка SSD / HDD или добавление ОЗУ" data-laptop="800" data-pc="800">
+            <span>
+              <span class="calc-item-title">Установка SSD / HDD или добавление ОЗУ</span>
+              <span class="calc-item-note">Монтаж, инициализация диска, тест стабильности памяти</span>
+            </span>
+          </span>
+          <span class="price item-price">800 ₽</span>
+        </label>
+
+        <label class="calc-item">
+          <span class="calc-item-left">
+            <input type="checkbox" class="calc-service" data-name="Установка ОС и базовых драйверов" data-laptop="1300" data-pc="1300">
+            <span>
+              <span class="calc-item-title">Установка ОС и базовых драйверов</span>
+              <span class="calc-item-note">Чистая установка с обновлением драйверов чипсета и видео</span>
+            </span>
+          </span>
+          <span class="price item-price">1 300 ₽</span>
+        </label>
+
+        <label class="calc-item">
+          <span class="calc-item-left">
+            <input type="checkbox" class="calc-service" data-name="Перенос системы на новый SSD (клонирование)" data-laptop="1400" data-pc="1400">
+            <span>
+              <span class="calc-item-title">Перенос системы на новый SSD (клонирование)</span>
+              <span class="calc-item-note">Без переустановки программ и потери файлов</span>
+            </span>
+          </span>
+          <span class="price item-price">1 400 ₽</span>
+        </label>
+
+        <label class="calc-item">
+          <span class="calc-item-left">
+            <input type="checkbox" class="calc-service" data-name="Замена основного узла (матрица / клавиатура / БП)" data-laptop="1600" data-pc="1100">
+            <span>
+              <span class="calc-item-title">Замена основного узла (матрица, клавиатура или БП)</span>
+              <span class="calc-item-note">Работа по замене без учёта цены самой детали</span>
+            </span>
+          </span>
+          <span class="price item-price">1 600 ₽</span>
+        </label>
+
+        <label class="calc-item">
+          <span class="calc-item-left">
+            <input type="checkbox" class="calc-service" data-name="Сложная разборка / сборка ПК с нуля" data-laptop="2400" data-pc="2500">
+            <span>
+              <span class="calc-item-title">Сложная разборка / сборка ПК с нуля</span>
+              <span class="calc-item-note">Для ноутбука — перепайка заклёпок клавиатуры; для ПК — полная сборка</span>
+            </span>
+          </span>
+          <span class="price item-price">2 400 ₽</span>
+        </label>
+
+        <label class="calc-item">
+          <span class="calc-item-left">
+            <input type="checkbox" id="calc-urgent" data-price="800">
+            <span>
+              <span class="calc-item-title">Срочное выполнение (в день обращения)</span>
+              <span class="calc-item-note">Приоритет в очереди, если не требуется заказ редких деталей</span>
+            </span>
+          </span>
+          <span class="price">+800 ₽</span>
+        </label>
+      </div>
+
+      <aside class="summary-box" aria-live="polite">
+        <div class="summary-head">
+          <h2>Итоговая смета</h2>
+          <span class="summary-badge" id="calc-device-label">Ноутбук</span>
+        </div>
+        <ul class="summary-items" id="calc-summary-list">
+          <li class="summary-empty">Выберите нужные позиции слева</li>
+        </ul>
+        <div class="summary-total">
+          <span>Ориентировочно</span>
+          <span class="price" id="calc-total">0 ₽</span>
+        </div>
+        <p class="summary-note">Без учёта стоимости новых запчастей. Точная сумма фиксируется после осмотра.</p>
+        <div class="actions">
+          <button type="button" class="btn btn-primary" id="calc-copy" disabled>Скопировать расчёт</button>
+          <button type="button" class="btn btn-dark-ghost" id="calc-reset">Сбросить</button>
+        </div>
+        <div class="copy-status" id="calc-copy-status"></div>
+      </aside>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span class="footer-brand">Мастерская «Шлейф» · Ремонт и обслуживание компьютеров</span>
+      <span>ул. Заводская, 14, офис 203 · Пн–Сб</span>
+    </div>
+  </footer>
+  <script src="app.js"></script>
+</body>
+</html>

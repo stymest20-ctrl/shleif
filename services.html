@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Прайс-лист — Мастерская «Шлейф»</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="topbar">
+    <div class="container topbar-inner">
+      <div class="topbar-group">
+        <span><span class="status-dot"></span>Пн–Пт 10:00–19:00 · Сб 11:00–16:00</span>
+        <span>ул. Заводская, 14, офис 203</span>
+      </div>
+      <div class="topbar-group">
+        <a href="tel:+79990001234">+7 (999) 000-12-34</a>
+        <a href="https://t.me/shleif_service" rel="noopener noreferrer">Telegram</a>
+      </div>
+    </div>
+  </div>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">
+        <span class="brand-mark"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+            <rect x="2" y="2" width="12" height="12" rx="1.5" stroke="currentColor" stroke-width="1.5"/>
+            <line x1="5.5" y1="2.5" x2="5.5" y2="13.5" stroke="currentColor" stroke-width="1.3"/>
+            <line x1="8" y1="2.5" x2="8" y2="13.5" stroke="#cc4418" stroke-width="1.5"/>
+            <line x1="10.5" y1="2.5" x2="10.5" y2="13.5" stroke="currentColor" stroke-width="1.3"/>
+          </svg></span>
+        <span>Шлейф</span>
+        <span class="brand-sub">сервис пк и ноутбуков</span>
+      </a>
+      <nav class="nav" aria-label="Основная навигация">
+        <a href="index.html">Главная</a>
+        <a href="services.html" aria-current="page">Прайс</a>
+        <a href="calculator.html">Калькулятор</a>
+        <a href="works.html">Примеры работ</a>
+        <a href="contacts.html">Контакты</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <span class="eyebrow">Актуальные расценки</span>
+    <h1>Прайс-лист на работы</h1>
+    <p class="lead">
+      Цены указаны за работу мастера без учёта стоимости новых запчастей. Если комплектующие ваши — ставим без наценки.
+    </p>
+
+    <div class="filter-bar" role="group" aria-label="Фильтр по категориям">
+      <button class="filter-btn is-active" type="button" data-filter="all">Все услуги</button>
+      <button class="filter-btn" type="button" data-filter="laptop">Ноутбуки</button>
+      <button class="filter-btn" type="button" data-filter="pc">Стационарные ПК</button>
+      <button class="filter-btn" type="button" data-filter="os">Диагностика и ОС</button>
+      <button class="filter-btn" type="button" data-filter="upgrade">Апгрейд и сборка</button>
+    </div>
+
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>Работа</th>
+            <th>Примечание</th>
+            <th>Срок</th>
+            <th>Цена</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr data-category="laptop">
+            <td>Чистка системы охлаждения ноутбука + замена термопасты</td>
+            <td class="td-note">Стандартные офисные и домашние модели</td>
+            <td>2–4 часа</td>
+            <td class="price">1 800 ₽</td>
+          </tr>
+          <tr data-category="laptop">
+            <td>Обслуживание игрового ноутбука (паста + термопрокладки)</td>
+            <td class="td-note">С подбором толщины прокладок на VRM и память</td>
+            <td>1 день</td>
+            <td class="price">2 900 ₽</td>
+          </tr>
+          <tr data-category="laptop">
+            <td>Замена матрицы экрана</td>
+            <td class="td-note">Без стоимости самой матрицы</td>
+            <td>1–2 часа</td>
+            <td class="price">1 600 ₽</td>
+          </tr>
+          <tr data-category="laptop">
+            <td>Замена клавиатуры (без распайки заклёпок)</td>
+            <td class="td-note">Модульная клавиатура на защёлках или винтах</td>
+            <td>1–2 часа</td>
+            <td class="price">1 200 ₽</td>
+          </tr>
+          <tr data-category="laptop">
+            <td>Замена клавиатуры с перепайкой пластиковых заклёпок</td>
+            <td class="td-note">Полная разборка топкейса</td>
+            <td>1 день</td>
+            <td class="price">2 400 ₽</td>
+          </tr>
+          <tr data-category="laptop">
+            <td>Замена разъёма питания (DC-jack)</td>
+            <td class="td-note">Шлейфовый или с пайкой на плату</td>
+            <td>1–2 дня</td>
+            <td class="price">2 200 ₽</td>
+          </tr>
+          <tr data-category="pc">
+            <td>Чистка системного блока и замена термопасты на CPU</td>
+            <td class="td-note">Продувка, чистка фильтров и вентиляторов</td>
+            <td>1–2 часа</td>
+            <td class="price">1 400 ₽</td>
+          </tr>
+          <tr data-category="pc">
+            <td>Обслуживание видеокарты (термопаста + термопрокладки)</td>
+            <td class="td-note">С замером температур до и после в FurMark</td>
+            <td>3–4 часа</td>
+            <td class="price">1 900 ₽</td>
+          </tr>
+          <tr data-category="pc">
+            <td>Замена блока питания с перекладкой кабелей</td>
+            <td class="td-note">Проверка напряжений по линиям 3.3 / 5 / 12 В</td>
+            <td>1–2 часа</td>
+            <td class="price">1 100 ₽</td>
+          </tr>
+          <tr data-category="os">
+            <td>Аппаратная диагностика ПК или ноутбука</td>
+            <td class="td-note">Бесплатно, если ремонт делаете у нас</td>
+            <td>1 день</td>
+            <td class="price">700 ₽</td>
+          </tr>
+          <tr data-category="os">
+            <td>Установка операционной системы и базовых драйверов</td>
+            <td class="td-note">Лицензия заказчика или свободная ОС (Linux)</td>
+            <td>2 часа</td>
+            <td class="price">1 300 ₽</td>
+          </tr>
+          <tr data-category="os">
+            <td>Клонирование системы со старого диска на новый SSD</td>
+            <td class="td-note">Сохраняются программы, файлы и настройки</td>
+            <td>2–3 часа</td>
+            <td class="price">1 400 ₽</td>
+          </tr>
+          <tr data-category="os">
+            <td>Восстановление данных с исправного или сбойного диска</td>
+            <td class="td-note">Копирование на носитель заказчика</td>
+            <td>1–2 дня</td>
+            <td class="price">от 1 500 ₽</td>
+          </tr>
+          <tr data-category="upgrade">
+            <td>Установка SSD / HDD или добавление оперативной памяти</td>
+            <td class="td-note">С проверкой стабильности памяти (MemTest)</td>
+            <td>1 час</td>
+            <td class="price">800 ₽</td>
+          </tr>
+          <tr data-category="upgrade">
+            <td>Сборка ПК из комплектующих заказчика</td>
+            <td class="td-note">Установка в корпус, кабель-менеджмент, настройка BIOS</td>
+            <td>1 день</td>
+            <td class="price">2 500 ₽</td>
+          </tr>
+          <tr data-category="upgrade">
+            <td>Перенос комплектующих в новый корпус</td>
+            <td class="td-note">С чисткой и заменой термопасты на процессоре</td>
+            <td>3–4 часа</td>
+            <td class="price">2 200 ₽</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="note-box">
+      Нужно прикинуть сумму сразу по нескольким пунктам? Перейдите в <a href="calculator.html">калькулятор стоимости</a> — там можно собрать список работ и скопировать готовую смету.
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span class="footer-brand">Мастерская «Шлейф» · Ремонт и обслуживание компьютеров</span>
+      <span>ул. Заводская, 14, офис 203 · Пн–Сб</span>
+    </div>
+  </footer>
+  <script src="app.js"></script>
+</body>
+</html>
